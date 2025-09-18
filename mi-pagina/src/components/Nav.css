@@ -1,0 +1,12 @@
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links a{
+    text-decoration: none;
+}
+.nav-links a:hover{
+    text-decoration: underline;
+    color: blue;
+}
